@@ -1,0 +1,6 @@
+{
+  "name": "Storyboard Generator",
+  "description": "Upload or write a video/film script and automatically generate a sequence of beautifully styled storyboard frames.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
